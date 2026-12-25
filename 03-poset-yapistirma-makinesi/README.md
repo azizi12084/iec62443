@@ -25,6 +25,10 @@ Bu dosyadaki makine kurgusaldır. Başlangıç durumuna ilişkin B1–B3 varsay�
 
 Marka, model, firmware sürümü, çalışma sıcaklığı, basınç ve kapasite henüz seçilmemiştir. Bu alanlar envanterde açıkça belirtilmiştir. Güvenlik seviyesi (SL-T) ile emniyet performans hedefi (PLr/SIL) ayrıntılı değerlendirme gerektirir
 
+## Tanıtım Videosu
+
+[▶ Makine tanıtım videosunu izlemek için tıklayın](https://youtu.be/2c5ZkAGC3Io)
+
 ## Belgeler
 
 [SWOT analizi](SWOT_Analizi.md) · [Kaynaklar](Kaynaklar.md)
